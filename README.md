@@ -310,4 +310,4 @@ The app shows the installed version and checks for updates automatically (Settin
 
 ## License
 
-MIT
+MIT, see [LICENSE](LICENSE). DrupalClaw runs on [PiClaw](https://github.com/rcarmo/piclaw); files taken from PiClaw keep its MIT license, Copyright (c) 2026 Rui Carmo.
